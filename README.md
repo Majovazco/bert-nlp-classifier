@@ -7,6 +7,12 @@ Fine-tuning encoder transformers for 3-class sentiment classification of hotel r
 
 **Notebook:** [`HW1_Transformers.ipynb`](HW1_Transformers.ipynb) — runs top to bottom on a free Colab T4 GPU in about 25–30 minutes.
 
+## Live demo
+
+**Try the deployed model:** [Bert Tripadvisor Rooms on Hugging Face Spaces](https://huggingface.co/spaces/Majovzco/bert-tripadvisor-rooms)
+
+The tuned BERT model is deployed as a Gradio app on Hugging Face Spaces (deployed Dec 30, 2026). Paste a hotel review and it predicts the sentiment for the `rooms` aspect — BAD, NEUTRAL or GOOD — with class probabilities and latency.
+
 ## The problem
 
 Classify TripAdvisor hotel reviews by sentiment for one aspect, on a 1–5 scale mapped to 3 classes:
@@ -78,7 +84,7 @@ This was not just training a model. The work was in the decisions behind it:
 
 ## Technologies
 
-Python · PyTorch · Hugging Face Transformers · Hugging Face Datasets · Optuna · scikit-learn · pandas · NumPy · matplotlib · seaborn · Google Colab (T4 GPU)
+Python · PyTorch · Hugging Face Transformers · Hugging Face Datasets · Hugging Face Spaces · Gradio · Optuna · scikit-learn · pandas · NumPy · matplotlib · seaborn · Google Colab (T4 GPU)
 
 ## How to run
 
