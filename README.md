@@ -1,14 +1,9 @@
-# BERT TripAdvisor Rooms — Aspect Sentiment Classifier
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+# BERT for Aspect-Based Sentiment Classification
 
 HSE University — Natural Language Processing, Homework №1
 *Neural Network Architectures: Transformers*
 
-Fine-tuning `bert-base-uncased` for 3-class sentiment classification of hotel reviews, with a baseline, a second encoder, hyperparameter tuning, and a layer-freezing experiment.
+Fine-tuning encoder transformers for 3-class sentiment classification of hotel reviews, with a baseline, a second encoder, hyperparameter tuning, and a layer-freezing experiment.
 
 **Notebook:** [`HW1_Transformers.ipynb`](HW1_Transformers.ipynb) — runs top to bottom on a free Colab T4 GPU in about 25–30 minutes.
 
@@ -18,13 +13,8 @@ Fine-tuning `bert-base-uncased` for 3-class sentiment classification of hotel re
 
 The tuned BERT model is deployed as a Gradio app on Hugging Face Spaces (deployed Dec 30, 2026). Paste a hotel review and it predicts the sentiment for the `rooms` aspect — BAD, NEUTRAL or GOOD — with class probabilities and latency.
 
-**Links:**
-- Demo (Hugging Face Space): https://huggingface.co/spaces/Majovzco/bert-tripadvisor-rooms
-- Model (Hugging Face Hub): https://huggingface.co/Majovzco/bert-tripadvisor-rooms
-- Notebook (Google Colab): https://colab.research.google.com/drive/170598p-yuhVDcvRShYHJK1GfAIPGV3mI
-- GitHub: https://github.com/Majovazco
-
-**Final test results:** Accuracy **0.8357** (83.57%) · Macro-F1 **0.7041** (70.41%) · Max tokens: 128 · Classes: BAD, NEUTRAL, GOOD
+- Model: https://huggingface.co/Majovzco/bert-tripadvisor-rooms
+- Notebook in Colab: https://colab.research.google.com/drive/1rFAuk2Fc6sUjTjgyWdjNyuVNjNq475x0
 
 ## The problem
 
