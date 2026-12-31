@@ -3,6 +3,8 @@ name: CI - Test Live Hugging Face Space
 on:
   push:
     branches: [ "main" ]
+  schedule:
+    - cron: "0 14 * * *" # Todos los días a las 14:00 UTC (~8:00 AM CDMX)
   workflow_dispatch:
 
 jobs:
